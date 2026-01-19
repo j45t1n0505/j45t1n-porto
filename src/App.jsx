@@ -7,7 +7,7 @@ function App() {
 
       <div className="hero mx-auto max-w-7xl grid md:grid-cols-2 gap-8 items-center px-4 sm:px-6 lg:px-8 py-10 pt-20 grid-cols-1">
         <div className="animate__animated animate__fadeInUp animate__delay-2s">
-          <div className="flex items-center gap-3 mb-6 bg-zinc-800 w-full sm:w-fit p-3 sm:p-4 rounded-2xl">
+          <div className="flex items-center gap-3 mb-6 neon-card w-full sm:w-fit p-3 sm:p-4 rounded-2xl">
             <img src={DataImage.HeroImage} alt="Hero Image" className="w-10 rounded-md" loading="lazy" />
             <q>Kode yang indah lahir dari pikiran yang terbuka. 🤘</q>
           </div>
@@ -30,7 +30,7 @@ function App() {
             <a
               href="#"
               aria-label="Download CV"
-              className="inline-flex items-center gap-2 bg-red-700 py-3 px-5 rounded-2xl hover:bg-red-800 w-full sm:w-auto justify-center touch-manipulation"
+              className="inline-flex items-center gap-2 neon-btn py-3 px-5 rounded-2xl w-full sm:w-auto justify-center touch-manipulation"
             >
               Download CV
               <i className="ri-download-line ri-lg" />
@@ -39,7 +39,7 @@ function App() {
             <a
               href="#proyek"
               aria-label="Lihat Proyek"
-              className="inline-flex items-center gap-2 bg-zinc-700 py-3 px-5 rounded-2xl hover:bg-zinc-800 w-full sm:w-auto justify-center touch-manipulation"
+              className="inline-flex items-center gap-2 neon-chip py-3 px-5 rounded-2xl w-full sm:w-auto justify-center touch-manipulation"
             >
               Lihat Proyek
               <i className="ri-arrow-down-line ri-lg" />
@@ -58,7 +58,7 @@ function App() {
       {/* Tentang Section */}
 
       <div className="tentang mt-32 py-10" id="tentang">
-        <div className="xl:w-2/3 lg:w-3/4 w-full mx-auto p-6 md:p-8 bg-zinc-800 rounded-lg" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="350">
+        <div className="xl:w-2/3 lg:w-3/4 w-full mx-auto p-6 md:p-8 neon-card rounded-lg" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="350">
           <img src={DataImage.HeroImage} alt="Hero Image" className="hidden sm:block w-12 rounded-md mb-6" loading="lazy"/>
 
           <p className="text-base leading-loose mb-6 md:mb-10">
@@ -76,7 +76,7 @@ function App() {
 
           <div className="flex flex-col sm:flex-row gap-6 sm:gap-8 items-center">
             <div className="flex flex-col items-center">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-red-500">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-red-500">
                 45<span className="text-lg sm:text-xl">+</span>
               </h2>
               <p className="text-sm sm:text-base">Proyek Selesai</p>
@@ -107,7 +107,7 @@ function App() {
               <img
                 src={tool.gambar}
                 alt={tool.nama}
-                className="w-12 sm:w-14 p-2 bg-zinc-800 rounded-md hover:bg-zinc-900 transition"
+                className="w-12 sm:w-14 p-2 neon-tool rounded-md transition"
                 loading="lazy"
               />
 
@@ -115,7 +115,7 @@ function App() {
 
               <p className="text-[11px] text-center mt-1 opacity-60">{tool.ket}</p>
 
-              <span className="mt-2 inline-block text-[11px] bg-zinc-700 px-2 py-0.5 rounded-full opacity-80">{tool.dad}</span>
+              <span className="mt-2 inline-block text-[11px] neon-chip px-2 py-0.5 rounded-full opacity-80">{tool.dad}</span>
             </div>
           ))}
         </div>
@@ -129,7 +129,7 @@ function App() {
 
         <div className="proyek-box mt-14 grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-8" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="350">
           {listProyek.map((proyek) => (
-            <div key={proyek.id} className="bg-zinc-800 rounded-lg overflow-hidden p-4 flex flex-col">
+              <div key={proyek.id} className="neon-card rounded-lg overflow-hidden p-4 flex flex-col">
               <img src={proyek.gambar} alt={proyek.nama} className="w-full h-40 sm:h-44 md:h-36 lg:h-44 object-cover rounded-md" loading="lazy"/>
 
               <h3 className="text-lg sm:text-xl font-bold mt-4">{proyek.nama}</h3>
@@ -138,14 +138,14 @@ function App() {
 
               <div className="flex flex-wrap mb-4 gap-2">
                 {proyek.tools.map((tool, index) => (
-                  <span key={index} className="inline-block bg-zinc-700 px-2 py-0.5 rounded-full text-[11px] opacity-80 mr-2">
+                  <span key={index} className="inline-block neon-chip px-2 py-0.5 rounded-full text-[11px] opacity-80 mr-2">
                     {tool}
                   </span>
                 ))}
               </div>
 
               <div className="mt-auto text-center w-full">
-                <a href="https://github.com/j45t1n0505" target="_blank" rel="noopener" aria-label={`Lihat website ${proyek.nama}`} className="inline-block w-full sm:w-auto bg-red-700 px-4 py-3 rounded-full text-white hover:bg-red-800">Lihat Hasil Proyek</a>
+                <a href="https://github.com/j45t1n0505" target="_blank" rel="noopener" aria-label={`Lihat website ${proyek.nama}`} className="inline-block w-full sm:w-auto neon-btn px-4 py-3 rounded-full text-white">Lihat Hasil Proyek</a>
               </div>
             </div>
           ))}
@@ -158,7 +158,7 @@ function App() {
         <h1 className="text-4xl mb-2 font-bold text-center" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="350">Kontak</h1>
         <p className="text-base/loose text-center mb-10 opacity-50" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="350">Silakan hubungi saya melalui email atau media sosial.</p>
         <form action="https://formsubmit.co/j45t1n0505@gmail.com" method="POST" 
-        className="sm:w-full max-w-2xl mx-auto bg-zinc-800 p-10 w-fit mx-auto rounded-md"
+        className="sm:w-full max-w-2xl mx-auto neon-card p-10 w-fit mx-auto rounded-md"
         autoComplete="off"
         >
           <div className="grid gap-4 flex flex-col gap-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="350">
@@ -180,7 +180,7 @@ function App() {
             </div>
 
             <div className="text-center grid gap-4 flex flex-col gap-2">
-              <button type="submit" className="inline-block bg-red-700 px-4 py-2 rounded-full text-white hover:bg-red-800 border border-zinc-500 rounded-sm">Kirim Pesan</button>
+              <button type="submit" className="inline-block neon-btn px-4 py-2 rounded-full text-white border border-transparent">Kirim Pesan</button>
             </div>
           </div>
         </form>

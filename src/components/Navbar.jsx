@@ -18,7 +18,7 @@ const Navbar = () => {
             open ? 'block' : 'hidden',
             'md:flex',
             'absolute md:static left-4 right-4 top-20 md:top-auto',
-            'bg-zinc-900/95 md:bg-transparent p-4 md:p-0 rounded-lg md:rounded-none',
+            'neon-overlay md:bg-transparent p-4 md:p-0 rounded-lg md:rounded-none',
             'shadow-md md:shadow-none z-50 md:z-auto',
             'flex flex-col md:flex-row gap-3 md:gap-6',
             'transition-all duration-200',
